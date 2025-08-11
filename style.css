@@ -1,0 +1,58 @@
+body{
+margin: 0;
+padding: 0;
+}
+.container{
+ column-count: 4;
+ text-align: justify;
+ font-size: medium;
+ font-family:'Times New Roman', Times, serif;
+}
+
+p::first-letter {
+  font-size: 5em;
+  float: left; 
+  line-height: 50%; 
+  margin: 0.1em; 
+}
+
+.container h1{
+  column-span: all;
+  margin-top: 0;
+  margin-bottom: 70px;
+  text-align: center;
+  font-size: 45%;
+  
+}
+
+#h{
+  color: violet;
+}
+
+#i{
+    color: rgb(0, 208, 255);
+}
+
+#n{
+  color: violet;
+}
+
+#a{
+  color: rgb(0, 208, 255);
+}
+
+#n{
+  color: violet;
+}
+
+#n{
+color: rgb(0, 208, 255);
+}
+
+#a{
+  color: violet;
+}
+.heading{
+  height: 110px;
+  width: 130px;
+}
